@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvelous Edoho - Resume</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0.5in;
+            line-height: 1.4;
+            color: #000;
+            background: white;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 0;
+        }
+        
+        .contact-info {
+            font-size: 11px;
+            margin: 5px 0;
+        }
+        
+        .section {
+            margin-bottom: 15px;
+        }
+        
+        .section-title {
+            font-weight: bold;
+            font-size: 12px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #000;
+            padding-bottom: 2px;
+            margin-bottom: 8px;
+        }
+        
+        .job-title {
+            font-weight: bold;
+            font-size: 12px;
+        }
+        
+        .company-date {
+            font-size: 11px;
+            margin-bottom: 5px;
+        }
+        
+        .job-description {
+            font-size: 11px;
+            margin-left: 0;
+        }
+        
+        .job-description ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+        
+        .job-description li {
+            margin-bottom: 3px;
+        }
+        
+        .project-title {
+            font-weight: bold;
+            font-size: 12px;
+            margin-bottom: 3px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            font-size: 11px;
+        }
+        
+        .skill-category {
+            margin-bottom: 5px;
+        }
+        
+        .skill-name {
+            font-weight: bold;
+            display: inline-block;
+            width: 100px;
+        }
+        
+        .links {
+            font-size: 11px;
+        }
+        
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Marvelous Edoho</h1>
+        <div class="contact-info">
+            Lagos, Nigeria | marvieedoho@gmail.com | linkedin.com/in/marvelous-e-2a803326a
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Profile</div>
+        <div class="job-description">
+            Cybersecurity Analyst with hands-on experience in the cybersecurity domain, specializing in penetration testing and log analysis. Proficient in developing threat detection systems while leading initiatives to enhance security protocols. Expertise encompasses a solid foundation in secure backend development and user education on cybersecurity best practices. Committed to leveraging skill sets and knowledge in malware analysis, threat hunting to contribute effectively to collaborative and comprehensive security initiatives.
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projects</div>
+        
+        <div class="project-title">PhishNet AI - Email Phishing Detection tool with Machine Learning</div>
+        <div class="company-date">Tech Stack: Python - scikit-learn, Streamlit, ML (TF-IDF + Logistic Regression)</div>
+        <div class="job-description">
+            Built a comprehensive email phishing detection system with a dark-themed Streamlit UI. Supported Single and batch email (.txt) scans with visualized confidence scores and CSV export.
+            <ul>
+                <li>Trained and deployed logistic regression model using TF-IDF feature extraction</li>
+                <li>Built Streamlit frontend with real-time predictions and chart visualizations</li>
+                <li>Integrated CLI scripts for headless batch predictions</li>
+                <li>Designed for future deployment with Flask and IMAP-based real-time scanning</li>
+            </ul>
+        </div>
+
+        <div class="project-title">BreachRadar - Real-Time Cyber Threat Simulation & Monitoring</div>
+        <div class="company-date">Tech Stack: Python, ELK Stack (Elasticsearch, Logstash, Kibana), Filebeat, Docker</div>
+        <div class="job-description">
+            Comprehensive cybersecurity monitoring platform utilizing Python automation, SQL/NoSQL databases, SOC/SIEM frameworks, logging systems, data visualization tools, and DevOps practices. Deployed Python log simulator to generate attack logs, shipped via Filebeat, processed via Logstash, and visualized in Kibana through comprehensive dashboards of the entire pipeline for easy monitoring.
+            
+            Highlights:
+            <ul>
+                <li>Real-time security event detection and visualization</li>
+                <li>Custom log pipeline with live dashboards (Kibana)</li>
+                <li>Simulated multiple attack types for training and demo purposes</li>
+                <li>Production-ready, modular and extensible SOC simulation</li>
+            </ul>
+        </div>
+
+        <div class="project-title">Python Network Sniffer - Real-Time Packet Capture & Analysis</div>
+        <div class="company-date">Tech Stack: Python, Scapy</div>
+        <div class="job-description">
+            Built a command-line threat packet sniffer to capture and analyze real-time network traffic. This project demonstrates hands-on experience with low-level packet inspection and network data flow, foundational to provision detection and network security.
+            
+            Highlights:
+            <ul>
+                <li>Captured live packets (TCP, UDP, ICMP) from network interfaces</li>
+                <li>Parsed and displayed relevant packet information for post-analysis</li>
+                <li>Developed using Python and Scapy for raw packet manipulation</li>
+                <li>Gained insight into OSI layers, packet structure, and real-time traffic monitoring</li>
+                <li>Optimized packet handling to prevent performance bottlenecks during high traffic</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Work Experience</div>
+        
+        <div class="job-title">Jul 2025 — Sep 2025 &nbsp;&nbsp;&nbsp; IT Support Intern, Seplat Energy &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Lagos</div>
+        <div class="job-description">
+            <ul>
+                <li>Oversaw ticketing workflows and resolved 95% of user support requests within 24 hours</li>
+                <li>Set up and configured new laptops and installed enterprise applications</li>
+                <li>Ran diagnostics, replaced faulty hardware, and troubleshot system issues</li>
+            </ul>
+        </div>
+
+        <div class="job-title">Jul 2024 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cybersecurity Analyst, Code Alpha</div>
+        <div class="job-description">
+            <ul>
+                <li>Conduct secure code reviews for Node.js applications, identifying vulnerabilities and recommending enhancements</li>
+                <li>Educate users on recognizing phishing attacks through comprehensive training sessions</li>
+                <li>Created network audits using Python and Scapy to capture and analyze traffic, enhancing understanding of packet structures</li>
+            </ul>
+        </div>
+
+        <div class="job-title">Apr 2024 — Apr 2025 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Head of Cybersecurity Team, Tech Innovation Club, Pan Atlantic University</div>
+        <div class="job-description">
+            <ul>
+                <li>Led campus Fintech Cybersecurity Hackathon, fostering innovation and collaboration among participants</li>
+                <li>Directed school Wi-Fi vulnerability analysis project, producing detailed reports to enhance network security</li>
+                <li>Collaborated with team members to implement secure backend development practices</li>
+                <li>Assessed and improved cybersecurity protocols within campus infrastructure</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        
+        <div class="job-title">Oct 2022 — Jul 2026 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; B.Sc. Information Science and Media Studies, Pan Atlantic University, Lagos, Nigeria</div>
+        <div class="job-description">
+            <ul>
+                <li>Studied Information Security, including access control, digital forensics, and cyber law</li>
+                <li>Gained comprehensive insight in cybersecurity protocols, SQL, and system vulnerabilities</li>
+                <li>Explored fundamental concepts in database management, application security, and system analysis</li>
+                <li>Applied principles of information assurance, privacy, and data protection</li>
+                <li>Gained familiarity with content management systems (CMS), security and digital rights management</li>
+            </ul>
+        </div>
+
+        <div class="job-title">Mar 2024 — Sep 2024 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ethical Hacking and Penetration Testing, Udemy - Zaid Sabih, eSecurityt</div>
+        <div class="job-description">
+            <ul>
+                <li>Gained hands-on experience in ethical hacking and penetration testing</li>
+                <li>Performed network attacks (MITM, DNS spoofing, Wi-Fi cracking) using tools like Wireshark, Aircrack-ng, Bettercap</li>
+                <li>Conducted website penetration testing and vulnerability assessments</li>
+                <li>Explored web app flaws (SQL, XSS, LFI) and created social engineering attacks</li>
+                <li>Practiced post-exploitation keylogging, persistence, privilege and system backdoor techniques</li>
+            </ul>
+        </div>
+
+        <div class="job-title">Mar 2024 — Apr 2024 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Certified in Cybersecurity (CC) – ISC2 Prep, Udemy, Thor Pedersen</div>
+        <div class="job-description">
+            <ul>
+                <li>Covered foundational cybersecurity concepts across 5 ISC2 CC domains</li>
+                <li>Gained knowledge in security principles, risk management, incident response, access control, and network security</li>
+                <li>Learned key system hardening, governance, and security operations</li>
+                <li>Practiced with 200+ exam-style questions and real-world scenarios</li>
+                <li>Developed readiness for ISC2 CC, CISSP, and other entry-level certifications</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <div class="skills-grid">
+            <div>
+                <div class="skill-category"><span class="skill-name">Nmap</span>JavaScript</div>
+                <div class="skill-category"><span class="skill-name">Wireshark</span>Network Monitoring</div>
+                <div class="skill-category"><span class="skill-name">Metasploit</span>Log Analysis</div>
+                <div class="skill-category"><span class="skill-name">Git</span>Secure APIs</div>
+                <div class="skill-category"><span class="skill-name">Docker</span>SQL</div>
+                <div class="skill-category"><span class="skill-name">Python</span>Pentesting</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
